@@ -22,22 +22,23 @@
 .SH NAME
 xgamma - Alter a monitor's gamma correction through the X server
 .SH SYNOPSIS
-.B "xgamma"
-[-display \fIdisplay\fP] [-screen \fIscreen\fP] [-quiet] [-version]
-[-gamma f.f | [[-rgamma f.f] [-ggamma f.f] [-bgamma f.f]]]
+.nf
+\fBxgamma\fP [\fB-display\fP \fIdisplay\fP] [\fB-screen\fP \fIscreen\fP] [\fB-quiet\fP] [\fB-help\fP|\fB-version\fP]
+       [\fB-gamma\fP \fIf.f\fP | [[\fB-rgamma\fP \fIf.f\fP] [\fB-ggamma\fP \fIf.f\fP] [\fB-bgamma\fP \fIf.f\fP]]]
+.fi
 .SH DESCRIPTION
 .PP
 .B xgamma
 allows X users to query and alter the gamma correction of a monitor via
 the X video mode extension (XFree86-VidModeExtension).
 .PP
-Note that the \fBxgamma\fP utility is obsolete and deficient, \fBxrandr\fP
+Note that the \fBxgamma\fP utility is obsolete and deficient, \fBxrandr\fP(1)
 should be used with drivers that support the \fBXRandr\fP extension.
 .PP
 If no value for the gamma correction is given via the
-.I -gamma
+.B -gamma
 or
-.IR -rgamma / -ggamma / -bgamma
+.BR -rgamma / -ggamma / -bgamma
 options,
 .B xgamma
 prints the current gamma correction of the display.
@@ -66,21 +67,21 @@ Print out the `Usage:' command syntax summary.
 Print out the program version and exit.
 .PP
 .TP 8
-.B "-gamma f.f"
+.BI "-gamma " "f.f"
 The gamma correction can either be defined as a single value, or
 separately for the red, green and blue components. This argument
 specifies the gamma correction as a single value.
 .PP
 .TP 8
-.B "-rgamma f.f"
+.BI "-rgamma " "f.f"
 This argument specifies the red component of the gamma correction.
 .PP
 .TP 8
-.B "-ggamma f.f"
+.BI "-ggamma " "f.f"
 This argument specifies the green component of the gamma correction.
 .PP
 .TP 8
-.B "-bgamma f.f"
+.BI "-bgamma " "f.f"
 This argument specifies the blue component of the gamma correction.
 .SH ENVIRONMENT
 .PP
@@ -96,8 +97,8 @@ drivers.
 The gamma values are passed to the Xserver with 3 decimal places of
 accuracy.
 .SH SEE ALSO
-xvidtune(__appmansuffix__),
-xrandr(__appmansuffix__)
+.BR xvidtune (__appmansuffix__),
+.BR xrandr (__appmansuffix__)
 .SH AUTHORS
 Kaleb S. Keithley, X Consortium.
 .br
