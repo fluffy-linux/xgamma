@@ -123,10 +123,12 @@ main(int argc, char *argv[])
 	    } else if (isabbreviation ("-quiet", arg, 1)) {
 		quiet = True;
 		continue;
-	    } else if (isabbreviation ("-version", arg, 1)) {
+	    } else if (isabbreviation ("-version", arg, 1) ||
+		       !strcmp("--version", arg)) {
 		puts(PACKAGE_STRING);
 		exit(EXIT_SUCCESS);
-	    } else if (isabbreviation ("-help", arg, 1)) {
+	    } else if (isabbreviation ("-help", arg, 1) ||
+		       !strcmp("--help", arg)) {
 		Syntax(NULL, EXIT_SUCCESS);
 	    } else if (isabbreviation ("-screen", arg, 1)) {
 		if (++i >= argc)
