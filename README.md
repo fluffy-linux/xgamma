@@ -1,6 +1,9 @@
 xgamma allows X users to query and alter the gamma correction of a
 monitor via the X video mode extension (XFree86-VidModeExtension).
 
+Note that the xgamma utility is obsolete and deficient, xrandr(1)
+should be used instead with drivers that support the XRandr extension.
+
 All questions regarding this software should be directed at the
 Xorg mailing list:
 
