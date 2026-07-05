@@ -42,7 +42,8 @@ if cc.has_argument('-fno-strict-aliasing')
   add_project_arguments('-fno-strict-aliasing', language: 'c')
 endif
 
-conf.set('HAVE_STRTOF', cc.has_function('strtof') ? '1' : false)
+conf.set('HAVE_STRTOF',
+  cc.has_function('strtof', prefix: '#include <stdlib.h>') ? '1' : false)
 
 # Checks for pkg-config packages
 dep_libx11     = dependency('x11', required: true)
